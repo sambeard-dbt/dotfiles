@@ -1,0 +1,50 @@
+# Added by dbt Fusion extension (ensure dbt binary dir on PATH)
+if [[ ":$PATH:" != *":/Users/sambeard/.local/bin:"* ]]; then
+  export PATH=/Users/sambeard/.local/bin:"$PATH"
+fi
+# Added by dbt Fusion extension
+alias dbtf=/Users/sambeard/.local/bin/dbt
+
+# Added by dbt installer
+export PATH="$PATH:/Users/sambeard/.local/bin"
+
+# ⊹˚｡⋆ fae shell ⋆｡˚⊹
+
+# git branch in prompt, as a little blossom
+autoload -Uz vcs_info
+zstyle ':vcs_info:*' enable git
+zstyle ':vcs_info:git:*' formats ' %F{13}🌸 %b%f'
+precmd_functions+=( vcs_info )
+setopt PROMPT_SUBST
+
+# 🌿 path 🌸 branch
+#    ✨ ❯
+PROMPT='%F{2}🌿%f %F{10}%~%f${vcs_info_msg_0_}
+%F{13}✨%f %F{15}❯%f '
+RPROMPT='%F{8}%*%f'
+
+# greenery for ls
+export CLICOLOR=1
+export LSCOLORS=GxFxCxDxBxegedabagaced
+
+# a whisper from the fae when a new shell wakes
+fae_whisper() {
+  local whispers=(
+    "✨ a fairy left dewdrops on your keyboard ✨"
+    "🌸 the garden has been waiting for you 🌸"
+    "🍄 mushrooms sprouted overnight 🍄"
+    "🌿 morning, little wanderer 🌿"
+    "🧚 a fae is napping in the corner — tread softly 🧚"
+    "💚 the moss remembers your steps 💚"
+    "🌷 petals drifted in from somewhere 🌷"
+    "✨ the forest stirs awake ✨"
+    "🦋 a moth left a thought on the sill 🦋"
+    "🌙 the glade is hushed and listening 🌙"
+  )
+  print -P "%F{10}${whispers[$((RANDOM % ${#whispers[@]} + 1))]}%f"
+}
+[[ -o interactive ]] && fae_whisper
+
+# little spells
+alias garden='print -P "\n  %F{10}🌿  🍄   🌸     🌿     🌷  ✨  🌿%f\n      %F{13}🧚%f  %F{15}~ a small clearing ~%f  %F{13}🧚%f\n  %F{10}🌿     🌷  🍄    🌿   🌸    🌿%f\n"'
+alias sparkle='clear && fae_whisper'

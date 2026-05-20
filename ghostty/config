@@ -1,0 +1,48 @@
+# ⊹˚｡⋆ moss & blossom ⋆｡˚⊹
+# a soft fae glade for the terminal
+
+font-family = "SF Mono"
+font-size = 14
+
+# deep moss + petal cream
+background = 0f1a14
+foreground = e8e1d4
+
+# pink-blossom cursor, gently blinking
+cursor-color = ffb6d9
+cursor-style = bar
+cursor-style-blink = true
+
+# lavender mist selection
+selection-background = 5a4e6b
+selection-foreground = f8f0ff
+
+# fae palette — greens, petals, dew, bluebell
+palette = 0=#1a2820
+palette = 1=#d96991
+palette = 2=#7fb685
+palette = 3=#e8c074
+palette = 4=#8aa9d6
+palette = 5=#c890d6
+palette = 6=#9dd9d2
+palette = 7=#e8e1d4
+palette = 8=#3a5040
+palette = 9=#ff95b6
+palette = 10=#a5d6a0
+palette = 11=#f5dc99
+palette = 12=#b3c7e8
+palette = 13=#e2b4ee
+palette = 14=#c0e9e4
+palette = 15=#fff8ee
+
+# a little mist over the glade
+background-opacity = 0.92
+background-blur-radius = 20
+
+# cozy breathing room
+window-padding-x = 14
+window-padding-y = 12
+window-padding-balance = true
+
+# clean titlebar so the colors carry the vibe
+macos-titlebar-style = transparent
